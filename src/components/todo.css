@@ -1,121 +1,146 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: #e3f2fd;
-    min-height: 100vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+.todo-page {
+    max-width: 85%;
+    margin: 40px auto;
     padding: 20px;
-}
-
-.todo-container {
-    width: 100%;
-    max-width: 400px;
-    background: #ffffff;
-    padding: 25px;
+    background: #eaf4fd;
     border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(30, 136, 229, 0.15);
-    border: 1px solid #bbdefb;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
 }
 
-h1 {
-    text-align: center;
-    margin-bottom: 25px;
-    color: #1565c0;
-    /* Rich blue for heading */
-    font-size: 1.7rem;
-    font-weight: 600;
+.header h1 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
 }
-
-.todo-input-section,
-.todo-search-section {
+    
+.top-bar {
     display: flex;
     gap: 10px;
-    margin-bottom: 18px;
+    margin-bottom: 15px;
 }
 
-input {
+.task-input {
     flex: 1;
-    padding: 11px 15px;
-    border: 1px solid #bbdefb;
-    border-radius: 6px;
+    padding: 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
     font-size: 0.95rem;
-    transition: all 0.2s;
-    background-color: #f5f9ff;
+    background: #fff;
 }
 
-input:focus {
-    border-color: #64b5f6;
-    outline: none;
-    background-color: #fff;
-    box-shadow: 0 0 0 3px rgba(100, 181, 246, 0.2);
-}
-
-button {
-    padding: 11px 18px;
-    border: none;
-    background: #42a5f5;
+.add-btn {
+    background: #2563eb;
     color: white;
-    border-radius: 6px;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
     cursor: pointer;
-    font-size: 0.95rem;
-    font-weight: 500;
-    transition: all 0.2s;
 }
 
-button:hover {
-    background: #1e88e5;
+.add-btn:hover {
+    background: #1e40af;
+}
+
+.search-wrapper {
+    display: flex;
+    align-items: center;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding: 13px;
+    background: white;
+    margin-bottom: 15px;
+}
+
+.search-icon {
+    color: #9ca3af;
+    margin-right: 6px;
+}
+
+.search-wrapper input {
+    border: none;
+    outline: none;
+    flex: 1;
 }
 
 .todo-list {
     list-style: none;
-    margin-top: 20px;
+    padding: 0;
+    margin: 0;
 }
 
-.todo-list li {
+.todo-item {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background: #f5f9ff;
+    background: white;
+    border-radius: 8px;
+    padding: 12px 14px;
     margin-bottom: 10px;
-    padding: 14px 16px;
-    border: 1px solid #e3f2fd;
+    border: 1px solid #e5e7eb;
+    transition: box-shadow 0.2s ease;
+}
+
+.todo-item:hover {
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.todo-text {
+    font-size: 1rem;
+    color: #111827;
+}
+
+.todo-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.edit-btn {
+    background: #3b82f6;
+    color: white;
+    border: none;
+    padding: 6px 10px;
     border-radius: 6px;
-    transition: all 0.2s;
+    cursor: pointer;
 }
 
-.todo-list li:hover {
-    background-color: #ebf5ff;
+.delete-btn {
+    background: #ef4444;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
 }
 
-.todo-list li span {
-    color: #0d47a1;
-    font-size: 0.95rem;
-    flex-grow: 1;
-    margin-right: 15px;
-    word-break: break-word;
+.save-btn {
+    background: #10b981;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-right: 2px;
 }
 
-.todo-list li button {
-    background: #ef5350;
-    padding: 7px 12px;
-    font-size: 0.85rem;
+.cancel-btn {
+    background: #9ca3af;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
 }
 
-.todo-list li button:hover {
-    background: #e53935;
+.clear-btn {
+    background: #ef4444;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 15px;
 }
 
 .no-tasks {
     text-align: center;
-    color: #546e7a;
-    font-size: 0.95rem;
-    padding: 20px 0;
-    margin-top: 10px;
+    color: #9ca3af;
 }
